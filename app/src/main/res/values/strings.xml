@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">I am disciplined and focused on improving myself every day.</string>
+    <string name="affirmation2">I learn quickly and turn knowledge into real skills.</string>
+    <string name="affirmation3">I stay calm, confident, and in control of my actions.</string>
+    <string name="affirmation4">I finish what I start and trust my ability to succeed.</string>
+    <string name="affirmation5">I grow stronger through challenges and never give up.</string>
+    <string name="affirmation6">I manage my time wisely and make consistent progress.</string>
+    <string name="affirmation7">I believe in my potential and take bold steps forward.</string>
+    <string name="affirmation8">I enjoy learning and mastering new skills with ease.</string>
+    <string name="affirmation9">I am patient with myself and committed to long-term growth.</string>
+    <string name="affirmation10">I create a better future through daily effort and focus.</string>
+
+</resources>
